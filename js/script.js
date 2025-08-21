@@ -1,5 +1,5 @@
 document.addEventListener("DOMContentLoaded", () => {
-    const startDateISO = "2025-07-03T00:00:00";
+    const startDateISO = "2025-04-21T00:00:00";
 
     const startButton = document.querySelector(".start-btn");
     const loveContent = document.getElementById("loveContent");
@@ -7,7 +7,7 @@ document.addEventListener("DOMContentLoaded", () => {
     const timeTogether = document.getElementById("timeTogether");
     const startScreen = document.querySelector(".start-screen");
 
-    const imageNames = ["1.png", "2.png", "3.png"];
+    const imageNames = ["1.png", "2.png", "3.png", "4.png", "5.png"];
     const IMAGE_BASE = "./img/";
 
     let heartsInterval = null;
